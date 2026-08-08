@@ -1,0 +1,11 @@
+streamlit==1.32.2
+pandas
+numpy
+scikit-learn
+prophet
+langchain
+langchain-google-genai
+matplotlib
+plotly
+python-dotenv
+statsmodels
